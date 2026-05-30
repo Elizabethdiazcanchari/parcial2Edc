@@ -16,6 +16,7 @@ namespace CadParcial2Edc
     {
         public int id { get; set; }
         public int idCanal { get; set; }
+        public int idCategoriaPrograma { get; set; }
         public string titulo { get; set; }
         public string descripcion { get; set; }
         public Nullable<int> duracion { get; set; }
@@ -27,5 +28,6 @@ namespace CadParcial2Edc
         public short estadoRegistro { get; set; }
     
         public virtual Canal Canal { get; set; }
+        public virtual CategoriaPrograma CategoriaPrograma { get; set; }
     }
 }

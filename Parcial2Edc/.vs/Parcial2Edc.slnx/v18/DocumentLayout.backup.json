@@ -3,6 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{32B513D9-8C81-4A42-A82F-1DAD9EB06D5F}|CpParcial2Edc\\CpParcial2Edc.csproj|c:\\users\\nam\\documents\\informatica\\fundamentos de la programacion\\parcial\\eliz\\parcial2edc\\cpparcial2edc\\frmprograma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32B513D9-8C81-4A42-A82F-1DAD9EB06D5F}|CpParcial2Edc\\CpParcial2Edc.csproj|solutionrelative:cpparcial2edc\\frmprograma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D7FE2E-304C-4307-B17B-C218E4F6A39E}|ClnParcial2Edc\\ClnParcial2Edc.csproj|c:\\users\\nam\\documents\\informatica\\fundamentos de la programacion\\parcial\\eliz\\parcial2edc\\clnparcial2edc\\categoriaprogramacln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D7FE2E-304C-4307-B17B-C218E4F6A39E}|ClnParcial2Edc\\ClnParcial2Edc.csproj|solutionrelative:clnparcial2edc\\categoriaprogramacln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D7FE2E-304C-4307-B17B-C218E4F6A39E}|ClnParcial2Edc\\ClnParcial2Edc.csproj|c:\\users\\nam\\documents\\informatica\\fundamentos de la programacion\\parcial\\eliz\\parcial2edc\\clnparcial2edc\\programacln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D7FE2E-304C-4307-B17B-C218E4F6A39E}|ClnParcial2Edc\\ClnParcial2Edc.csproj|solutionrelative:clnparcial2edc\\programacln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34F94ECA-B719-4FFD-9D5B-532A3DE822A7}|CadParcial2Edc\\CadParcial2Edc.csproj|c:\\users\\nam\\documents\\informatica\\fundamentos de la programacion\\parcial\\eliz\\parcial2edc\\cadparcial2edc\\categoriaprograma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34F94ECA-B719-4FFD-9D5B-532A3DE822A7}|CadParcial2Edc\\CadParcial2Edc.csproj|solutionrelative:cadparcial2edc\\categoriaprograma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68D7FE2E-304C-4307-B17B-C218E4F6A39E}|ClnParcial2Edc\\ClnParcial2Edc.csproj|c:\\users\\nam\\documents\\informatica\\fundamentos de la programacion\\parcial\\eliz\\parcial2edc\\clnparcial2edc\\canalcln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68D7FE2E-304C-4307-B17B-C218E4F6A39E}|ClnParcial2Edc\\ClnParcial2Edc.csproj|solutionrelative:clnparcial2edc\\canalcln.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{32B513D9-8C81-4A42-A82F-1DAD9EB06D5F}|CpParcial2Edc\\CpParcial2Edc.csproj|c:\\users\\nam\\documents\\informatica\\fundamentos de la programacion\\parcial\\eliz\\parcial2edc\\cpparcial2edc\\frmprograma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{32B513D9-8C81-4A42-A82F-1DAD9EB06D5F}|CpParcial2Edc\\CpParcial2Edc.csproj|solutionrelative:cpparcial2edc\\frmprograma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -23,11 +43,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriaPrograma.cs",
+              "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\CadParcial2Edc\\CategoriaPrograma.cs",
+              "RelativeDocumentMoniker": "CadParcial2Edc\\CategoriaPrograma.cs",
+              "ToolTip": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\CadParcial2Edc\\CategoriaPrograma.cs",
+              "RelativeToolTip": "CadParcial2Edc\\CategoriaPrograma.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T15:09:27.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProgramaCln.cs",
+              "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\ClnParcial2Edc\\ProgramaCln.cs",
+              "RelativeDocumentMoniker": "ClnParcial2Edc\\ProgramaCln.cs",
+              "ToolTip": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\ClnParcial2Edc\\ProgramaCln.cs",
+              "RelativeToolTip": "ClnParcial2Edc\\ProgramaCln.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowBwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:37:34.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FrmPrograma.cs",
+              "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\CpParcial2Edc\\FrmPrograma.cs",
+              "RelativeDocumentMoniker": "CpParcial2Edc\\FrmPrograma.cs",
+              "ToolTip": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\CpParcial2Edc\\FrmPrograma.cs",
+              "RelativeToolTip": "CpParcial2Edc\\FrmPrograma.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwDIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:28:00.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CanalCln.cs",
+              "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\ClnParcial2Edc\\CanalCln.cs",
+              "RelativeDocumentMoniker": "ClnParcial2Edc\\CanalCln.cs",
+              "ToolTip": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\ClnParcial2Edc\\CanalCln.cs",
+              "RelativeToolTip": "ClnParcial2Edc\\CanalCln.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:26:26.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriaProgramaCln.cs",
+              "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\ClnParcial2Edc\\CategoriaProgramaCln.cs",
+              "RelativeDocumentMoniker": "ClnParcial2Edc\\CategoriaProgramaCln.cs",
+              "ToolTip": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\ClnParcial2Edc\\CategoriaProgramaCln.cs",
+              "RelativeToolTip": "ClnParcial2Edc\\CategoriaProgramaCln.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T14:26:01.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "FrmPrograma.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\Parcial2Edc\\CpParcial2Edc\\FrmPrograma.cs",
               "RelativeDocumentMoniker": "CpParcial2Edc\\FrmPrograma.cs",
@@ -39,7 +124,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "ddl_dml_parcial2Edc.sql ",
               "DocumentMoniker": "C:\\Users\\Nam\\Documents\\Informatica\\Fundamentos de la programacion\\Parcial\\eliz\\ddl_dml_parcial2Edc.sql",
               "RelativeDocumentMoniker": "..\\ddl_dml_parcial2Edc.sql",

@@ -66,6 +66,9 @@
             this.pnlAcciones = new System.Windows.Forms.Panel();
             this.btnBuscar = new System.Windows.Forms.Button();
             this.txtParametro = new System.Windows.Forms.TextBox();
+            this.cbxCategoria = new System.Windows.Forms.ComboBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.erpCategoria = new System.Windows.Forms.ErrorProvider(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.erpProductor)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudDuracion)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.erpDuracion)).BeginInit();
@@ -79,6 +82,7 @@
             this.gbxListado.SuspendLayout();
             this.gbxDatos.SuspendLayout();
             this.pnlAcciones.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.erpCategoria)).BeginInit();
             this.SuspendLayout();
             // 
             // erpProductor
@@ -87,10 +91,11 @@
             // 
             // cbxEstado
             // 
+            this.cbxEstado.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cbxEstado.FormattingEnabled = true;
             this.cbxEstado.Location = new System.Drawing.Point(473, 79);
             this.cbxEstado.Name = "cbxEstado";
-            this.cbxEstado.Size = new System.Drawing.Size(141, 24);
+            this.cbxEstado.Size = new System.Drawing.Size(196, 24);
             this.cbxEstado.TabIndex = 21;
             // 
             // nudDuracion
@@ -124,7 +129,7 @@
             this.txtProductor.Location = new System.Drawing.Point(473, 49);
             this.txtProductor.MaxLength = 20;
             this.txtProductor.Name = "txtProductor";
-            this.txtProductor.Size = new System.Drawing.Size(176, 22);
+            this.txtProductor.Size = new System.Drawing.Size(196, 22);
             this.txtProductor.TabIndex = 18;
             // 
             // dtpFechaEstreno
@@ -376,6 +381,8 @@
             // 
             // gbxDatos
             // 
+            this.gbxDatos.Controls.Add(this.cbxCategoria);
+            this.gbxDatos.Controls.Add(this.label1);
             this.gbxDatos.Controls.Add(this.cbxEstado);
             this.gbxDatos.Controls.Add(this.nudDuracion);
             this.gbxDatos.Controls.Add(this.lblEstado);
@@ -433,6 +440,28 @@
             this.txtParametro.TabIndex = 16;
             this.txtParametro.Enter += new System.EventHandler(this.btnBuscar_Click);
             // 
+            // cbxCategoria
+            // 
+            this.cbxCategoria.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbxCategoria.FormattingEnabled = true;
+            this.cbxCategoria.Location = new System.Drawing.Point(473, 112);
+            this.cbxCategoria.Name = "cbxCategoria";
+            this.cbxCategoria.Size = new System.Drawing.Size(196, 24);
+            this.cbxCategoria.TabIndex = 23;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(368, 112);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(69, 16);
+            this.label1.TabIndex = 22;
+            this.label1.Text = "Categoria:";
+            // 
+            // erpCategoria
+            // 
+            this.erpCategoria.ContainerControl = this;
+            // 
             // FrmPrograma
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -462,6 +491,7 @@
             this.gbxDatos.ResumeLayout(false);
             this.gbxDatos.PerformLayout();
             this.pnlAcciones.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.erpCategoria)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -505,6 +535,9 @@
         private System.Windows.Forms.ErrorProvider erpFechaEstreno;
         private System.Windows.Forms.ErrorProvider erpEstado;
         private System.Windows.Forms.ErrorProvider erpClasificacion;
+        private System.Windows.Forms.ComboBox cbxCategoria;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.ErrorProvider erpCategoria;
     }
 }
 

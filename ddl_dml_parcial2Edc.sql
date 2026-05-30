@@ -25,9 +25,16 @@ CREATE TABLE Canal (
     estado SMALLINT
 );
 
+CREATE TABLE CategoriaPrograma (
+    id INT IDENTITY(1, 1) PRIMARY KEY,
+    nombre VARCHAR(30),
+    estado SMALLINT
+);
+
 CREATE TABLE Programa (
     id INT IDENTITY(1, 1) PRIMARY KEY,
     idCanal INT NOT NULL,
+    idCategoriaPrograma INT NOT NULL,
     titulo VARCHAR(100) NOT NULL,
     descripcion VARCHAR(250),
     duracion INT,
@@ -37,13 +44,20 @@ CREATE TABLE Programa (
     
     CONSTRAINT fk_Programa_Canal 
         FOREIGN KEY (idCanal) 
-        REFERENCES Canal (id)
+        REFERENCES Canal (id),
+    CONSTRAINT fk_Programa_CategoriaPrograma 
+        FOREIGN KEY (idCategoriaPrograma) 
+        REFERENCES CategoriaPrograma (id)
 );
 
 -- Agregar columnas de auditoria y estado
 ALTER TABLE Canal ADD  usuarioRegistro VARCHAR(50) NOT NULL DEFAULT SUSER_NAME();
 ALTER TABLE Canal ADD  fechaRegistro DATETIME NOT NULL DEFAULT GETDATE();
 ALTER TABLE Canal ADD  estadoRegistro SMALLINT NOT NULL DEFAULT 1; -- -1: Eliminado, 0: Inactivo, 1: Activo
+
+ALTER TABLE CategoriaPrograma ADD  usuarioRegistro VARCHAR(50) NOT NULL DEFAULT SUSER_NAME();
+ALTER TABLE CategoriaPrograma ADD  fechaRegistro DATETIME NOT NULL DEFAULT GETDATE();
+ALTER TABLE CategoriaPrograma ADD  estadoRegistro SMALLINT NOT NULL DEFAULT 1; -- -1: Eliminado, 0: Inactivo, 1: Activo
 
 ALTER TABLE Programa ADD  usuarioRegistro VARCHAR(50) NOT NULL DEFAULT SUSER_NAME();
 ALTER TABLE Programa ADD  fechaRegistro DATETIME NOT NULL DEFAULT GETDATE();
@@ -58,10 +72,14 @@ CREATE PROC paProgramaListar
     @parametro VARCHAR(50) 
 AS
 BEGIN
+    SET NOCOUNT ON; 
+
     SELECT 
         p.id, 
         p.idCanal, 
         c.nombre AS nombreCanal, 
+        p.idCategoriaPrograma,
+        cp.nombre AS Categoria, 
         p.titulo, 
         p.descripcion, 
         p.duracion, 
@@ -75,9 +93,11 @@ BEGIN
         Programa p
     INNER JOIN 
         Canal c ON c.id = p.idCanal
-    WHERE p.estadoRegistro > 0
-        AND (ISNULL(p.titulo,'') + ISNULL(p.descripcion,'') + ISNULL(c.nombre,'')) 
-    LIKE '%' + REPLACE(@parametro,' ','%') + '%'
+    INNER JOIN 
+        CategoriaPrograma cp ON cp.id = p.idCategoriaPrograma 
+    WHERE 
+        p.estadoRegistro > 0
+        AND (ISNULL(p.titulo,'') + ISNULL(p.descripcion,'') + ISNULL(c.nombre,'')) LIKE '%' + REPLACE(@parametro,' ','%') + '%'
     ORDER BY 
         p.estado DESC, 
         p.titulo ASC;
@@ -95,11 +115,19 @@ INSERT INTO Canal (nombre, frecuencia, estado) VALUES
 ('Canal 2', '102.2 FM', 1),
 ('Canal 3', '103.3 FM', 0);
 
-INSERT INTO Programa (idCanal, titulo, descripcion, duracion, productor, fechaEstreno, estado) VALUES 
-(1, 'Noticiero Matutino', 'Noticias de la mañana', 60, 'Juan Perez', '2023-01-15', 1),
-(1, 'Show de Comedia', 'Programa de comedia y entretenimiento', 30, 'Ana Gomez', '2023-02-20', 1),
-(2, 'Documental de Naturaleza', 'Explorando la vida salvaje', 45, 'Carlos Ruiz', '2023-03-10', 0),
-(3, 'Programa Deportivo', 'Resumen de eventos deportivos', 60, 'Luis Martinez', '2023-04-05', 1);
+INSERT INTO CategoriaPrograma (nombre, estado) VALUES
+('Informativo', 1),
+('Entretenimiento', 1),
+('Educativo', 1),
+('Deportivo', 0),
+('Cultural', 1),
+('Infantil', 1);
+
+INSERT INTO Programa (idCanal, idCategoriaPrograma, titulo, descripcion, duracion, productor, fechaEstreno, estado) VALUES 
+(1, 1, 'Noticiero Matutino', 'Noticias de la mañana', 60, 'Juan Perez', '2023-01-15', 1),
+(1, 2, 'Show de Comedia', 'Programa de comedia y entretenimiento', 30, 'Ana Gomez', '2023-02-20', 1),
+(2, 3, 'Documental de Naturaleza', 'Explorando la vida salvaje', 45, 'Carlos Ruiz', '2023-03-10', 0),
+(3, 4, 'Programa Deportivo', 'Resumen de eventos deportivos', 60, 'Luis Martinez', '2023-04-05', 1);
 
 -- Leer 
 SELECT * FROM Canal;

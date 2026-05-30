@@ -26,6 +26,7 @@ namespace Parcial2Edc
             dgvLista.DataSource = lista;
             dgvLista.Columns["id"].Visible = false;
             dgvLista.Columns["idCanal"].Visible = false;
+            dgvLista.Columns["idCategoriaPrograma"].Visible = false;
             dgvLista.Columns["estadoRegistro"].Visible = false;
 
             dgvLista.Columns["titulo"].HeaderText = "Título";
@@ -38,6 +39,7 @@ namespace Parcial2Edc
             dgvLista.Columns["fechaRegistro"].HeaderText = "Fecha Registro";
 
             dgvLista.Columns["nombreCanal"].HeaderText = "Canal";
+            dgvLista.Columns["categoria"].HeaderText = "Categoria";
 
             if (lista.Count > 0) dgvLista.CurrentCell = dgvLista.Rows[0].Cells["Titulo"];
             btnEditar.Enabled = lista.Count > 0;
@@ -53,11 +55,21 @@ namespace Parcial2Edc
             cbxCanal.SelectedIndex = -1;
         }
 
+        private void cargarCategoria()
+        {
+            var lista = CategoriaProgramaCln.listar();
+            cbxCategoria.DataSource = lista;
+            cbxCategoria.ValueMember = "id";
+            cbxCategoria.DisplayMember = "nombre";
+            cbxCategoria.SelectedIndex = -1;
+        }
+
         private void FrmProgramas_Load(object sender, EventArgs e)
         {
             Size = new Size(763, 342);
             listar();
             cargarCanal();
+            cargarCategoria();
 
             cbxEstado.DataSource = new List<KeyValuePair<int, string>> {
             new KeyValuePair<int, string>(1, "En emisión"),
@@ -86,6 +98,7 @@ namespace Parcial2Edc
             var programa = ProgramaCln.obtenerUno(id);
 
             cbxCanal.SelectedValue = programa.idCanal;
+            cbxCategoria.SelectedValue = programa.idCategoriaPrograma;
             txtTitulo.Text = programa.titulo;
             txtDescripcion.Text = programa.descripcion;
             nudDuracion.Value = (decimal)programa.duracion;
@@ -101,6 +114,7 @@ namespace Parcial2Edc
             txtTitulo.Clear();
             txtDescripcion.Clear();
             cbxCanal.SelectedIndex = -1;
+            cbxCategoria.SelectedIndex = -1;
             nudDuracion.Value = 60;
             txtProductor.Clear();
             dtpFechaEstreno.Value = DateTime.Now;
@@ -130,6 +144,7 @@ namespace Parcial2Edc
 
             erpTitulo.Clear();
             erpCanal.Clear();
+            erpCategoria.Clear();
             erpDescripcion.Clear();
             erpDuracion.Clear();
             erpProductor.Clear();
@@ -145,6 +160,12 @@ namespace Parcial2Edc
             if (cbxCanal.SelectedIndex == -1)
             {
                 erpCanal.SetError(cbxCanal, "Debe seleccionar un canal");
+                esValido = false;
+            }
+
+            if (cbxCategoria.SelectedIndex == -1)
+            {
+                erpCategoria.SetError(cbxCategoria, "Debe seleccionar una categoria");
                 esValido = false;
             }
 
@@ -189,6 +210,7 @@ namespace Parcial2Edc
                 programa.titulo = txtTitulo.Text.Trim();
                 programa.descripcion = txtDescripcion.Text.Trim();
                 programa.idCanal = (int)cbxCanal.SelectedValue;
+                programa.idCategoriaPrograma = (int)cbxCanal.SelectedValue;
                 programa.duracion = (int)nudDuracion.Value;
                 programa.productor = txtProductor.Text.Trim();
                 programa.fechaEstreno = dtpFechaEstreno.Value;

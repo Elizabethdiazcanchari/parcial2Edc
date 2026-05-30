@@ -16,6 +16,8 @@ namespace CadParcial2Edc
         public int id { get; set; }
         public int idCanal { get; set; }
         public string nombreCanal { get; set; }
+        public int idCategoriaPrograma { get; set; }
+        public string Categoria { get; set; }
         public string titulo { get; set; }
         public string descripcion { get; set; }
         public Nullable<int> duracion { get; set; }

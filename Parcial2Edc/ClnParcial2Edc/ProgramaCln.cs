@@ -26,6 +26,7 @@ namespace ClnParcial2Edc
             {
                 var existe = context.Programa.Find(programa.id);
                 existe.idCanal = programa.idCanal;
+                existe.idCategoriaPrograma = programa.idCategoriaPrograma;
                 existe.titulo = programa.titulo;
                 existe.descripcion = programa.descripcion;
                 existe.duracion = programa.duracion;

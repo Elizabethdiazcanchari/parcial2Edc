@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-  <EntityContainerMapping StorageEntityContainer="Parcial2EdcModelStoreContainer" CdmEntityContainer="Parcial2EdcEntities">
+  <EntityContainerMapping StorageEntityContainer="Parcial2EdcModeloStoreContainer" CdmEntityContainer="Parcial2EdcEntities">
     <EntitySetMapping Name="Canal">
-      <EntityTypeMapping TypeName="Parcial2EdcModel.Canal">
+      <EntityTypeMapping TypeName="Parcial2EdcModelo.Canal">
         <MappingFragment StoreEntitySet="Canal">
           <ScalarProperty Name="id" ColumnName="id" />
           <ScalarProperty Name="nombre" ColumnName="nombre" />
@@ -14,11 +14,24 @@
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
+    <EntitySetMapping Name="CategoriaPrograma">
+      <EntityTypeMapping TypeName="Parcial2EdcModelo.CategoriaPrograma">
+        <MappingFragment StoreEntitySet="CategoriaPrograma">
+          <ScalarProperty Name="id" ColumnName="id" />
+          <ScalarProperty Name="nombre" ColumnName="nombre" />
+          <ScalarProperty Name="estado" ColumnName="estado" />
+          <ScalarProperty Name="usuarioRegistro" ColumnName="usuarioRegistro" />
+          <ScalarProperty Name="fechaRegistro" ColumnName="fechaRegistro" />
+          <ScalarProperty Name="estadoRegistro" ColumnName="estadoRegistro" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
     <EntitySetMapping Name="Programa">
-      <EntityTypeMapping TypeName="Parcial2EdcModel.Programa">
+      <EntityTypeMapping TypeName="Parcial2EdcModelo.Programa">
         <MappingFragment StoreEntitySet="Programa">
           <ScalarProperty Name="id" ColumnName="id" />
           <ScalarProperty Name="idCanal" ColumnName="idCanal" />
+          <ScalarProperty Name="idCategoriaPrograma" ColumnName="idCategoriaPrograma" />
           <ScalarProperty Name="titulo" ColumnName="titulo" />
           <ScalarProperty Name="descripcion" ColumnName="descripcion" />
           <ScalarProperty Name="duracion" ColumnName="duracion" />
@@ -31,12 +44,14 @@
         </MappingFragment>
       </EntityTypeMapping>
     </EntitySetMapping>
-    <FunctionImportMapping FunctionImportName="paProgramaListar" FunctionName="Parcial2EdcModel.Store.paProgramaListar">
+    <FunctionImportMapping FunctionImportName="paProgramaListar" FunctionName="Parcial2EdcModelo.Store.paProgramaListar">
       <ResultMapping>
-        <ComplexTypeMapping TypeName="Parcial2EdcModel.paProgramaListar_Result">
+        <ComplexTypeMapping TypeName="Parcial2EdcModelo.paProgramaListar_Result">
           <ScalarProperty Name="id" ColumnName="id" />
           <ScalarProperty Name="idCanal" ColumnName="idCanal" />
           <ScalarProperty Name="nombreCanal" ColumnName="nombreCanal" />
+          <ScalarProperty Name="idCategoriaPrograma" ColumnName="idCategoriaPrograma" />
+          <ScalarProperty Name="Categoria" ColumnName="Categoria" />
           <ScalarProperty Name="titulo" ColumnName="titulo" />
           <ScalarProperty Name="descripcion" ColumnName="descripcion" />
           <ScalarProperty Name="duracion" ColumnName="duracion" />
